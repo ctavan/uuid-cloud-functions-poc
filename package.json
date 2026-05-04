@@ -6,6 +6,6 @@
     "deploy": "gcloud functions deploy helloworld --runtime nodejs10 --trigger-http --allow-unauthenticated"
   },
   "dependencies": {
-    "uuid": "^7.0.0"
+    "uuid": "^14.0.0"
   }
 }
